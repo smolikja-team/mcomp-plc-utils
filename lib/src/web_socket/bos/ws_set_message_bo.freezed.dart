@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'ws_set_message_bo.dart';
@@ -9,6 +9,7 @@ part of 'ws_set_message_bo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $WsSetMessageBOCopyWith<WsSetMessageBO> get copyWith => _$WsSetMessageBOCopyWith
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsSetMessageBO&&(identical(other.intent, intent) || other.intent == intent)&&const DeepCollectionEquality().equals(other.payload, payload));
+  final _this = this as WsSetMessageBO;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsSetMessageBO&&(identical(other.intent, _this.intent) || other.intent == _this.intent)&&const DeepCollectionEquality().equals(other.payload, _this.payload));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,intent,const DeepCollectionEquality().hash(payload));
+int get hashCode {
+  final _this = this as WsSetMessageBO;
+  return Object.hash(runtimeType,_this.intent,const DeepCollectionEquality().hash(_this.payload));
+}
 
 @override
 String toString() {
-  return 'WsSetMessageBO(intent: $intent, payload: $payload)';
+  final _this = this as WsSetMessageBO;
+  return 'WsSetMessageBO(intent: ${_this.intent}, payload: ${_this.payload})';
 }
 
 
@@ -66,7 +72,7 @@ class _$WsSetMessageBOCopyWithImpl<$Res>
 /// Create a copy of WsSetMessageBO
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? intent = null,Object? payload = null,}) {
-  return _then(_self.copyWith(
+  return _then(WsSetMessageBO(
 intent: null == intent ? _self.intent : intent // ignore: cast_nullable_to_non_nullable
 as String,payload: null == payload ? _self.payload : payload // ignore: cast_nullable_to_non_nullable
 as List<WsSetMessagePayloadBO>,
@@ -210,7 +216,7 @@ return $default(_that.intent,_that.payload);case _:
 @JsonSerializable()
 
 class _WsSetMessageBO implements WsSetMessageBO {
-  const _WsSetMessageBO({this.intent = 'set', required final  List<WsSetMessagePayloadBO> payload}): _payload = payload;
+  const _WsSetMessageBO({this.intent = 'set', required  List<WsSetMessagePayloadBO> payload}): _payload = payload;
   factory _WsSetMessageBO.fromJson(Map<String, dynamic> json) => _$WsSetMessageBOFromJson(json);
 
 @override@JsonKey() final  String intent;
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsSetMessageBO&&(identical(other.intent, intent) || other.intent == intent)&&const DeepCollectionEquality().equals(other._payload, _payload));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsSetMessageBO&&(identical(other.intent, intent) || other.intent == intent)&&const DeepCollectionEquality().equals(other.payload, _payload));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,intent,const DeepCollectionEquality().hash(_payload));
+int get hashCode {
+    return Object.hash(runtimeType,intent,const DeepCollectionEquality().hash(_payload));
+}
 
 @override
 String toString() {
-  return 'WsSetMessageBO(intent: $intent, payload: $payload)';
+    return 'WsSetMessageBO(intent: $intent, payload: $payload)';
 }
 
 

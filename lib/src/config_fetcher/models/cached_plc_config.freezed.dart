@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'cached_plc_config.dart';
@@ -9,6 +9,7 @@ part of 'cached_plc_config.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $CachedPlcConfigCopyWith<CachedPlcConfig> get copyWith => _$CachedPlcConfigCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is CachedPlcConfig&&(identical(other.plcId, plcId) || other.plcId == plcId)&&const DeepCollectionEquality().equals(other.config, config)&&(identical(other.metadata, metadata) || other.metadata == metadata));
+  final _this = this as CachedPlcConfig;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CachedPlcConfig&&(identical(other.plcId, _this.plcId) || other.plcId == _this.plcId)&&const DeepCollectionEquality().equals(other.config, _this.config)&&(identical(other.metadata, _this.metadata) || other.metadata == _this.metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,plcId,const DeepCollectionEquality().hash(config),metadata);
+int get hashCode {
+  final _this = this as CachedPlcConfig;
+  return Object.hash(runtimeType,_this.plcId,const DeepCollectionEquality().hash(_this.config),_this.metadata);
+}
 
 @override
 String toString() {
-  return 'CachedPlcConfig(plcId: $plcId, config: $config, metadata: $metadata)';
+  final _this = this as CachedPlcConfig;
+  return 'CachedPlcConfig(plcId: ${_this.plcId}, config: ${_this.config}, metadata: ${_this.metadata})';
 }
 
 
@@ -69,7 +75,7 @@ class _$CachedPlcConfigCopyWithImpl<$Res>
 /// Create a copy of CachedPlcConfig
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? plcId = null,Object? config = null,Object? metadata = null,}) {
-  return _then(_self.copyWith(
+  return _then(CachedPlcConfig(
 plcId: null == plcId ? _self.plcId : plcId // ignore: cast_nullable_to_non_nullable
 as String,config: null == config ? _self.config : config // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,metadata: null == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
@@ -223,7 +229,7 @@ return $default(_that.plcId,_that.config,_that.metadata);case _:
 
 @JsonSerializable(explicitToJson: true)
 class _CachedPlcConfig implements CachedPlcConfig {
-  const _CachedPlcConfig({required this.plcId, required final  Map<String, dynamic> config, required this.metadata}): _config = config;
+  const _CachedPlcConfig({required this.plcId, required  Map<String, dynamic> config, required this.metadata}): _config = config;
   factory _CachedPlcConfig.fromJson(Map<String, dynamic> json) => _$CachedPlcConfigFromJson(json);
 
 /// PLC identifier matching the Firebase Storage file name.
@@ -253,16 +259,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachedPlcConfig&&(identical(other.plcId, plcId) || other.plcId == plcId)&&const DeepCollectionEquality().equals(other._config, _config)&&(identical(other.metadata, metadata) || other.metadata == metadata));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _CachedPlcConfig&&(identical(other.plcId, plcId) || other.plcId == plcId)&&const DeepCollectionEquality().equals(other.config, _config)&&(identical(other.metadata, metadata) || other.metadata == metadata));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,plcId,const DeepCollectionEquality().hash(_config),metadata);
+int get hashCode {
+    return Object.hash(runtimeType,plcId,const DeepCollectionEquality().hash(_config),metadata);
+}
 
 @override
 String toString() {
-  return 'CachedPlcConfig(plcId: $plcId, config: $config, metadata: $metadata)';
+    return 'CachedPlcConfig(plcId: $plcId, config: $config, metadata: $metadata)';
 }
 
 

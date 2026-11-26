@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'ws_message_item_bo.dart';
@@ -9,6 +9,7 @@ part of 'ws_message_item_bo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $WsMessageItemBOCopyWith<WsMessageItemBO> get copyWith => _$WsMessageItemBOCopyW
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsMessageItemBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.value, value));
+  final _this = this as WsMessageItemBO;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsMessageItemBO&&(identical(other.id, _this.id) || other.id == _this.id)&&const DeepCollectionEquality().equals(other.value, _this.value));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(value));
+int get hashCode {
+  final _this = this as WsMessageItemBO;
+  return Object.hash(runtimeType,_this.id,const DeepCollectionEquality().hash(_this.value));
+}
 
 @override
 String toString() {
-  return 'WsMessageItemBO(id: $id, value: $value)';
+  final _this = this as WsMessageItemBO;
+  return 'WsMessageItemBO(id: ${_this.id}, value: ${_this.value})';
 }
 
 
@@ -66,7 +72,7 @@ class _$WsMessageItemBOCopyWithImpl<$Res>
 /// Create a copy of WsMessageItemBO
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? value = null,}) {
-  return _then(_self.copyWith(
+  return _then(WsMessageItemBO(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,
@@ -210,7 +216,7 @@ return $default(_that.id,_that.value);case _:
 @JsonSerializable()
 
 class _WsMessageItemBO implements WsMessageItemBO {
-  const _WsMessageItemBO({required this.id, @JsonKey(name: 'props') required final  Map<String, dynamic> value}): _value = value;
+  const _WsMessageItemBO({required this.id, @JsonKey(name: 'props') required  Map<String, dynamic> value}): _value = value;
   factory _WsMessageItemBO.fromJson(Map<String, dynamic> json) => _$WsMessageItemBOFromJson(json);
 
 @override final  String id;
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsMessageItemBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other._value, _value));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsMessageItemBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.value, _value));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_value));
+int get hashCode {
+    return Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_value));
+}
 
 @override
 String toString() {
-  return 'WsMessageItemBO(id: $id, value: $value)';
+    return 'WsMessageItemBO(id: $id, value: $value)';
 }
 
 

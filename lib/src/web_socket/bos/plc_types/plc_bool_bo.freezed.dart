@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'plc_bool_bo.dart';
@@ -9,6 +9,7 @@ part of 'plc_bool_bo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $PlcBoolBOCopyWith<PlcBoolBO> get copyWith => _$PlcBoolBOCopyWithImpl<PlcBoolBO>
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PlcBoolBO&&(identical(other.value, value) || other.value == value)&&(identical(other.dt, dt) || other.dt == dt));
+  final _this = this as PlcBoolBO;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PlcBoolBO&&(identical(other.value, _this.value) || other.value == _this.value)&&(identical(other.dt, _this.dt) || other.dt == _this.dt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,value,dt);
+int get hashCode {
+  final _this = this as PlcBoolBO;
+  return Object.hash(runtimeType,_this.value,_this.dt);
+}
 
 @override
 String toString() {
-  return 'PlcBoolBO(value: $value, dt: $dt)';
+  final _this = this as PlcBoolBO;
+  return 'PlcBoolBO(value: ${_this.value}, dt: ${_this.dt})';
 }
 
 
@@ -66,7 +72,7 @@ class _$PlcBoolBOCopyWithImpl<$Res>
 /// Create a copy of PlcBoolBO
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? value = null,Object? dt = null,}) {
-  return _then(_self.copyWith(
+  return _then(PlcBoolBO(
 value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
 as bool,dt: null == dt ? _self.dt : dt // ignore: cast_nullable_to_non_nullable
 as String,
@@ -229,16 +235,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PlcBoolBO&&(identical(other.value, value) || other.value == value)&&(identical(other.dt, dt) || other.dt == dt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PlcBoolBO&&(identical(other.value, value) || other.value == value)&&(identical(other.dt, dt) || other.dt == dt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,value,dt);
+int get hashCode {
+    return Object.hash(runtimeType,value,dt);
+}
 
 @override
 String toString() {
-  return 'PlcBoolBO(value: $value, dt: $dt)';
+    return 'PlcBoolBO(value: $value, dt: $dt)';
 }
 
 

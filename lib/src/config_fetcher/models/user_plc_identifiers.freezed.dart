@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'user_plc_identifiers.dart';
@@ -9,6 +9,7 @@ part of 'user_plc_identifiers.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -31,16 +32,21 @@ $UserPlcIdentifiersCopyWith<UserPlcIdentifiers> get copyWith => _$UserPlcIdentif
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserPlcIdentifiers&&(identical(other.userId, userId) || other.userId == userId)&&const DeepCollectionEquality().equals(other.identifiers, identifiers)&&(identical(other.cachedAt, cachedAt) || other.cachedAt == cachedAt));
+  final _this = this as UserPlcIdentifiers;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserPlcIdentifiers&&(identical(other.userId, _this.userId) || other.userId == _this.userId)&&const DeepCollectionEquality().equals(other.identifiers, _this.identifiers)&&(identical(other.cachedAt, _this.cachedAt) || other.cachedAt == _this.cachedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,const DeepCollectionEquality().hash(identifiers),cachedAt);
+int get hashCode {
+  final _this = this as UserPlcIdentifiers;
+  return Object.hash(runtimeType,_this.userId,const DeepCollectionEquality().hash(_this.identifiers),_this.cachedAt);
+}
 
 @override
 String toString() {
-  return 'UserPlcIdentifiers(userId: $userId, identifiers: $identifiers, cachedAt: $cachedAt)';
+  final _this = this as UserPlcIdentifiers;
+  return 'UserPlcIdentifiers(userId: ${_this.userId}, identifiers: ${_this.identifiers}, cachedAt: ${_this.cachedAt})';
 }
 
 
@@ -69,7 +75,7 @@ class _$UserPlcIdentifiersCopyWithImpl<$Res>
 /// Create a copy of UserPlcIdentifiers
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? userId = null,Object? identifiers = null,Object? cachedAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(UserPlcIdentifiers(
 userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
 as String,identifiers: null == identifiers ? _self.identifiers : identifiers // ignore: cast_nullable_to_non_nullable
 as List<String>,cachedAt: null == cachedAt ? _self.cachedAt : cachedAt // ignore: cast_nullable_to_non_nullable
@@ -214,7 +220,7 @@ return $default(_that.userId,_that.identifiers,_that.cachedAt);case _:
 @JsonSerializable()
 
 class _UserPlcIdentifiers implements UserPlcIdentifiers {
-  const _UserPlcIdentifiers({required this.userId, required final  List<String> identifiers, required this.cachedAt}): _identifiers = identifiers;
+  const _UserPlcIdentifiers({required this.userId, required  List<String> identifiers, required this.cachedAt}): _identifiers = identifiers;
   factory _UserPlcIdentifiers.fromJson(Map<String, dynamic> json) => _$UserPlcIdentifiersFromJson(json);
 
 /// User ID who owns these identifiers.
@@ -244,16 +250,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserPlcIdentifiers&&(identical(other.userId, userId) || other.userId == userId)&&const DeepCollectionEquality().equals(other._identifiers, _identifiers)&&(identical(other.cachedAt, cachedAt) || other.cachedAt == cachedAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserPlcIdentifiers&&(identical(other.userId, userId) || other.userId == userId)&&const DeepCollectionEquality().equals(other.identifiers, _identifiers)&&(identical(other.cachedAt, cachedAt) || other.cachedAt == cachedAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,userId,const DeepCollectionEquality().hash(_identifiers),cachedAt);
+int get hashCode {
+    return Object.hash(runtimeType,userId,const DeepCollectionEquality().hash(_identifiers),cachedAt);
+}
 
 @override
 String toString() {
-  return 'UserPlcIdentifiers(userId: $userId, identifiers: $identifiers, cachedAt: $cachedAt)';
+    return 'UserPlcIdentifiers(userId: $userId, identifiers: $identifiers, cachedAt: $cachedAt)';
 }
 
 

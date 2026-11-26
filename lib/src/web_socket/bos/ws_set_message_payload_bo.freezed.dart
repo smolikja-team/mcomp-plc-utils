@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'ws_set_message_payload_bo.dart';
@@ -9,6 +9,7 @@ part of 'ws_set_message_payload_bo.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -28,16 +29,21 @@ $WsSetMessagePayloadBOCopyWith<WsSetMessagePayloadBO> get copyWith => _$WsSetMes
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsSetMessagePayloadBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.update, update));
+  final _this = this as WsSetMessagePayloadBO;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is WsSetMessagePayloadBO&&(identical(other.id, _this.id) || other.id == _this.id)&&const DeepCollectionEquality().equals(other.update, _this.update));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(update));
+int get hashCode {
+  final _this = this as WsSetMessagePayloadBO;
+  return Object.hash(runtimeType,_this.id,const DeepCollectionEquality().hash(_this.update));
+}
 
 @override
 String toString() {
-  return 'WsSetMessagePayloadBO(id: $id, update: $update)';
+  final _this = this as WsSetMessagePayloadBO;
+  return 'WsSetMessagePayloadBO(id: ${_this.id}, update: ${_this.update})';
 }
 
 
@@ -66,7 +72,7 @@ class _$WsSetMessagePayloadBOCopyWithImpl<$Res>
 /// Create a copy of WsSetMessagePayloadBO
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? update = null,}) {
-  return _then(_self.copyWith(
+  return _then(WsSetMessagePayloadBO(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as String,update: null == update ? _self.update : update // ignore: cast_nullable_to_non_nullable
 as Map<String, dynamic>,
@@ -210,7 +216,7 @@ return $default(_that.id,_that.update);case _:
 @JsonSerializable()
 
 class _WsSetMessagePayloadBO implements WsSetMessagePayloadBO {
-  const _WsSetMessagePayloadBO({required this.id, @JsonKey(name: 'props') required final  Map<String, dynamic> update}): _update = update;
+  const _WsSetMessagePayloadBO({required this.id, @JsonKey(name: 'props') required  Map<String, dynamic> update}): _update = update;
   factory _WsSetMessagePayloadBO.fromJson(Map<String, dynamic> json) => _$WsSetMessagePayloadBOFromJson(json);
 
 @override final  String id;
@@ -235,16 +241,18 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsSetMessagePayloadBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other._update, _update));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _WsSetMessagePayloadBO&&(identical(other.id, id) || other.id == id)&&const DeepCollectionEquality().equals(other.update, _update));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_update));
+int get hashCode {
+    return Object.hash(runtimeType,id,const DeepCollectionEquality().hash(_update));
+}
 
 @override
 String toString() {
-  return 'WsSetMessagePayloadBO(id: $id, update: $update)';
+    return 'WsSetMessagePayloadBO(id: $id, update: $update)';
 }
 
 
