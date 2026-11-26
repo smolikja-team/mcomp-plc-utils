@@ -52,10 +52,8 @@ void main() {
         2.5,
       );
       expect(
-        PlcStringBO.fromJson(<String, dynamic>{
-          'val': 'closed',
-          'dt': 'STRING',
-        }).value,
+        PlcStringBO.fromJson(<String, dynamic>{'val': 'closed', 'dt': 'STRING'})
+            .value,
         'closed',
       );
     });
@@ -140,10 +138,7 @@ void main() {
       final controller = WebSocketController()
         ..requestStateUpdate(plcId: 'PLC_1', deviceIds: ['DEV_1', 'DEV_2']);
 
-      expect(
-        controller.pendingStateRequestsFor('PLC_1'),
-        {'DEV_1', 'DEV_2'},
-      );
+      expect(controller.pendingStateRequestsFor('PLC_1'), {'DEV_1', 'DEV_2'});
 
       controller.dispose();
     });
@@ -153,10 +148,11 @@ void main() {
         ..requestStateUpdate(plcId: 'PLC_1', deviceIds: ['DEV_1', 'DEV_2'])
         ..requestStateUpdate(plcId: 'PLC_1', deviceIds: ['DEV_2', 'DEV_3']);
 
-      expect(
-        controller.pendingStateRequestsFor('PLC_1'),
-        {'DEV_1', 'DEV_2', 'DEV_3'},
-      );
+      expect(controller.pendingStateRequestsFor('PLC_1'), {
+        'DEV_1',
+        'DEV_2',
+        'DEV_3',
+      });
 
       controller.dispose();
     });

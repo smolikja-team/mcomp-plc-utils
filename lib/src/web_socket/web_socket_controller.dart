@@ -425,9 +425,7 @@ class WebSocketController {
     required List<String> deviceIds,
   }) {
     if (!_channels.containsKey(plcId)) {
-      _pendingStateRequests
-          .putIfAbsent(plcId, () => {})
-          .addAll(deviceIds);
+      _pendingStateRequests.putIfAbsent(plcId, () => {}).addAll(deviceIds);
       _logger.info(
         'Queued state update for devices: $deviceIds, on PLC: $plcId',
       );
