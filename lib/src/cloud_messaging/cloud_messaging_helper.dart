@@ -182,9 +182,16 @@ class CloudMessagingHelper {
     }
   }
 
-  /// Get the FCM token for this device
+  /// Get the FCM registration token for this device.
+  ///
+  /// `FirebaseMessaging.getToken` is deprecated since firebase_messaging 17.1
+  /// in favour of `register()` / `onRegistered`, which return the Firebase
+  /// Installation ID (FID) instead of the FCM registration token. Switching
+  /// would change the identifier backends receive, so the token is kept
+  /// until backends support direct-send messaging to FIDs.
   static Future<String?> getToken() async {
     try {
+      // ignore: deprecated_member_use
       return await FirebaseMessaging.instance.getToken();
     } catch (e) {
       _logger.shout('Error getting FCM token: $e');
